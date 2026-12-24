@@ -1,0 +1,61 @@
+{
+  "id": "fixture-weekend-trip",
+  "title": "Saturday day trip with a kid",
+  "platform": "voice",
+  "turns": [
+    {
+      "id": "v1",
+      "role": "user",
+      "index": 0,
+      "content": "Goal: plan a Saturday day trip that a seven-year-old will actually finish. Continue this in a new chat if we hang up."
+    },
+    {
+      "id": "v2",
+      "role": "assistant",
+      "index": 1,
+      "content": "Any hard nos on parks or roads?"
+    },
+    {
+      "id": "v3",
+      "role": "user",
+      "index": 2,
+      "content": "Pin: no amusement parks. Must not take the winding canyon road — motion-sick kid."
+    },
+    {
+      "id": "v4",
+      "role": "assistant",
+      "index": 3,
+      "content": "Got it."
+    },
+    {
+      "id": "v5",
+      "role": "user",
+      "index": 4,
+      "content": "Decision: going with the science museum plus a picnic, not the zoo."
+    },
+    {
+      "id": "v6",
+      "role": "user",
+      "index": 5,
+      "content": "Blocker: waiting on museum weekend hours. Zoo membership expired anyway."
+    },
+    {
+      "id": "v7",
+      "role": "user",
+      "index": 6,
+      "content": "Open: still need packed lunch ideas that survive a warm car."
+    },
+    {
+      "id": "v8",
+      "role": "user",
+      "index": 7,
+      "content": "Tone: keep it light, no itinerary-police energy."
+    },
+    {
+      "id": "v9",
+      "role": "assistant",
+      "index": 8,
+      "content": "Science museum, picnic, skip the canyon road. I will wait on hours before locking a start time."
+    }
+  ]
+}

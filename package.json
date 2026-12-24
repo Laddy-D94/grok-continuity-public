@@ -1,0 +1,24 @@
+{
+  "name": "grok-continuity",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "description": "Living seed + rehydrate for native / cross-chat Grok continuity. Bot is the quality bar, not the customer.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "tsx --test test/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "pack-fixture": "tsx src/cli/pack-fixture.ts",
+    "pack-live": "tsx src/cli/pack-live.ts"
+  },
+  "dependencies": {
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^22.18.1",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2"
+  }
+}
